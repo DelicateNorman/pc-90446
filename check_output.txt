@@ -1,0 +1,12 @@
+Cross-pair cycle, triple, norm and Gram identities passed
+Opposite-pair sums, differences and multiplication order passed
+Planar determinant, polynomial elimination and counts passed
+Incorrect planar length rejected
+Binary positive control passed all 64 anchored equations
+Four-outcome (C3) passes pair and triple checks
+Fourth moments and string counts {64: 192, 65: 64}
+Anchored order-four equations satisfied 0 of 1024
+Repeated-setting and repeated-outcome controls rejected
+Perpendicular branch: 16 local strings, complete C and D settings
+Coplanar branch: 4 local strings, complete C setting
+Reversed difference rejected
